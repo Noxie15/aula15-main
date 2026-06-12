@@ -12,5 +12,13 @@
   "type": "commonjs",
   "dependencies": {
     "express": "^5.2.1"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Noxie15/aula15-main.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Noxie15/aula15-main/issues"
+  },
+  "homepage": "https://github.com/Noxie15/aula15-main#readme"
 }
